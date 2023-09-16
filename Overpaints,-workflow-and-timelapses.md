@@ -56,14 +56,14 @@
 * [muraljoe](https://www.youtube.com/@muraljoe/videos)
 * [PIGEON 82](https://www.youtube.com/@666pigeon/videos)
 * [Sinix Design](https://www.youtube.com/@sinixdesign/videos)
-[Swatches](https://www.youtube.com/@Swatches/videos)
-[TFiddlerArt](https://www.youtube.com/@tfiddlerart1531/videos)
-[TamplierPainter](https://www.youtube.com/@TamplierPainter/videos)
-[Xiaofei Ye](https://www.youtube.com/@xiaofeiye1444/videos)
-[Yanjun Cheng Art](https://www.youtube.com/@YanjunChengArt/videos)
-[Yoneyama Mai](https://www.youtube.com/@yoneyamai/videos)
-[NIPS](https://www.youtube.com/@ARTBYNIPS/videos)
-[Dave Greco](https://www.youtube.com/@DaveGreco/videos)
+* [Swatches](https://www.youtube.com/@Swatches/videos)
+* [TFiddlerArt](https://www.youtube.com/@tfiddlerart1531/videos)
+* [TamplierPainter](https://www.youtube.com/@TamplierPainter/videos)
+* [Xiaofei Ye](https://www.youtube.com/@xiaofeiye1444/videos)
+* [Yanjun Cheng Art](https://www.youtube.com/@YanjunChengArt/videos)
+* [Yoneyama Mai](https://www.youtube.com/@yoneyamai/videos)
+* [NIPS](https://www.youtube.com/@ARTBYNIPS/videos)
+* [Dave Greco](https://www.youtube.com/@DaveGreco/videos)
 # 
 ### Курсы/Лекции
 # 
