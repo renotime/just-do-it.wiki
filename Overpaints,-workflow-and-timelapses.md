@@ -69,8 +69,8 @@
 # 
 * [Shaddy Safadi - Digital Painting Tutorials](https://www.youtube.com/playlist?list=PL0SSy7vUJ6ExSzVbhaliZ6S8242dJtKDm)
 * [Rinotuna's VODs](https://www.youtube.com/@JagoGambar/videos)
-[склад](https://www.youtube.com/@shiroiyuki7478/videos)
-[склад 2](https://www.youtube.com/@digitalpainting-world/videos)
+* [склад](https://www.youtube.com/@shiroiyuki7478/videos)
+* [склад 2](https://www.youtube.com/@digitalpainting-world/videos)
 ### Рефы и прочее
 #
 > Дейли
