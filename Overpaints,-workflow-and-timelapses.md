@@ -24,6 +24,8 @@
 * [Stealing Materials for Armor 🛡️ ⚔️ - Character Design Critique (Part 4 of 5)](https://www.youtube.com/watch?v=9ULjmK3AVJo)
 * [⛔ Avoid Generic Designs, man. ⛔ - Character Design Critique (Part 3 of 5)](https://www.youtube.com/watch?v=zvCO5i61-uQ)
 * [My favorite art secret - Simultaneous Contrast (clip from class #33)](https://www.youtube.com/watch?v=CdU9FEA9S-0)
+* [Paintover of S Yoshiko](https://www.youtube.com/watch?v=pr3hzsuolbU)
+
 
 
 * [[ 설 수강생 피드백 1탄 ] 살짝 만졌는데 이렇게 다르다고? 아트디렉터 설만의 감성을 가득 담아낸 수강생 그림 피드백!](https://www.youtube.com/watch?v=KsFih322Y1E)
@@ -32,14 +34,7 @@
 # 
 ### Видосы/Профили
 # 
-* [【Krenz】繪畫乾貨：人體通用比例](https://www.youtube.com/watch?v=3sXm8_-40tI)
-* https://www.youtube.com/@s.michaelhampton9556
-* https://www.youtube.com/@AlexanderRyzhkin
-* https://www.youtube.com/@AnatomyForSculptors
-* https://www.youtube.com/@ModernDayJames
-* https://www.youtube.com/@ProkoTV
-* https://www.youtube.com/@mangamaterialsyoutube9454
-* https://www.youtube.com/@TheNotedAnatomist
+https://www.youtube.com/@Swatches
 > 
 * https://twitter.com/kato_anatomy
 * https://twitter.com/taco1704
