@@ -25,32 +25,30 @@
 * [⛔ Avoid Generic Designs, man. ⛔ - Character Design Critique (Part 3 of 5)](https://www.youtube.com/watch?v=zvCO5i61-uQ)
 * [My favorite art secret - Simultaneous Contrast (clip from class #33)](https://www.youtube.com/watch?v=CdU9FEA9S-0)
 * [Paintover of S Yoshiko](https://www.youtube.com/watch?v=pr3hzsuolbU)
-
-
-
 * [[ 설 수강생 피드백 1탄 ] 살짝 만졌는데 이렇게 다르다고? 아트디렉터 설만의 감성을 가득 담아낸 수강생 그림 피드백!](https://www.youtube.com/watch?v=KsFih322Y1E)
 * [sessa#6 添削赤ペン動画🖋💮](https://www.youtube.com/watch?v=y3GEfQVI5W8)
-
 # 
-### Видосы/Профили
+### Timelapse/Speedpaint
 # 
-https://www.youtube.com/@Swatches
 > 
-* https://twitter.com/kato_anatomy
-* https://twitter.com/taco1704
-* https://www.artstation.com/shitong
-* https://www.artstation.com/anatomy4sculptors
+* [DaoLeTrong](https://www.youtube.com/@DaoLeTrong/videos)
+* [u_u_zan](https://www.youtube.com/@u_u_zan/videos)
+* [HxxG . ホン](https://www.youtube.com/@HxxG/videos)
+* [Christophe Young](https://www.youtube.com/@christopheyoungart/videos)
+[Porforever](https://www.youtube.com/@Porforever/videos)
+[SSS by applibot](https://www.youtube.com/@sssbyapplibot2654/videos)
+[ろるあ/Rolua](https://www.youtube.com/@rolua2542/videos)
+[Fajyobore파죠보레](https://www.youtube.com/@Fajyobore/videos)
+[cutestintrovert](https://www.youtube.com/@cutestintrovert4522/videos)
+[Coax Illust](https://www.youtube.com/@coax/videos)
+
+
 # 
 ### Курсы/Лекции
 # 
-* [Analytical Figure Drawing by Michael Hampton](https://www.youtube.com/watch?v=f4353W2Xqm0)
-* [Anatomy of the Human Body - Proko](https://www.proko.com/course/anatomy-of-the-human-body/overview)
-* [Figure Drawing Fundamentals - Proko](https://www.proko.com/course/figure-drawing-fundamentals/overview)
-* [Scott Eaton Artistic Anatomy for Digital Artists 2013](https://www.scott-eaton.com/anatomy-for-artists-online-course)
-* [Artstation - Painting facial features Eye, Lips, Nose by Naranbaatar Ganbold](https://naranbaatars.artstation.com/store/r8Oz/painting-facial-features-bundle)
-* [How to draw human body in perspective＋How to rotate stuff in perspective+How to control angle and proportion in perspective](https://krenzcushart.gumroad.com/l/cRkSh?layout=profile)
-* [Understanding and Painting the Head - Marco Bucci](https://marcobucciartstore.com/products/understanding-and-painting-the-head)
-#
+* [Shaddy Safadi - Digital Painting Tutorials](https://www.youtube.com/playlist?list=PL0SSy7vUJ6ExSzVbhaliZ6S8242dJtKDm)
+
+
 ### Рефы и прочее
 #
 > Дейли
