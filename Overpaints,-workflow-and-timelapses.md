@@ -27,6 +27,7 @@
 * [Paintover of S Yoshiko](https://www.youtube.com/watch?v=pr3hzsuolbU)
 * [[ 설 수강생 피드백 1탄 ] 살짝 만졌는데 이렇게 다르다고? 아트디렉터 설만의 감성을 가득 담아낸 수강생 그림 피드백!](https://www.youtube.com/watch?v=KsFih322Y1E)
 * [sessa#6 添削赤ペン動画🖋💮](https://www.youtube.com/watch?v=y3GEfQVI5W8)
+* [КАК РИСОВАТЬ ПОРТРЕТ/ ДОРАБАТЫВАЮ АРТЫ ПОДПИСЧИКОВ](https://www.youtube.com/watch?v=-FhnxnEkvbE)
 # 
 ### Timelapse/Speedpaint
 # 
@@ -35,20 +36,41 @@
 * [u_u_zan](https://www.youtube.com/@u_u_zan/videos)
 * [HxxG . ホン](https://www.youtube.com/@HxxG/videos)
 * [Christophe Young](https://www.youtube.com/@christopheyoungart/videos)
-[Porforever](https://www.youtube.com/@Porforever/videos)
-[SSS by applibot](https://www.youtube.com/@sssbyapplibot2654/videos)
-[ろるあ/Rolua](https://www.youtube.com/@rolua2542/videos)
-[Fajyobore파죠보레](https://www.youtube.com/@Fajyobore/videos)
-[cutestintrovert](https://www.youtube.com/@cutestintrovert4522/videos)
-[Coax Illust](https://www.youtube.com/@coax/videos)
-
-
+* [Porforever](https://www.youtube.com/@Porforever/videos)
+* [SSS by applibot](https://www.youtube.com/@sssbyapplibot2654/videos)
+* [ろるあ/Rolua](https://www.youtube.com/@rolua2542/videos)
+* [Fajyobore파죠보레](https://www.youtube.com/@Fajyobore/videos)
+* [cutestintrovert](https://www.youtube.com/@cutestintrovert4522/videos)
+* [Coax Illust](https://www.youtube.com/@coax/videos)
+* [aruurara](https://www.youtube.com/@aruurara8142/videos)
+* [Atey Ghailan](https://www.youtube.com/@ateyghailan9353/videos)
+* [BO CHEN](https://www.youtube.com/@bochen6820/videos)
+* [ddal](https://www.youtube.com/@ddal6681/videos)
+* [Deiv Calviz](https://www.youtube.com/@deivcalviz/videos)
+* [Esben Lash](https://www.youtube.com/@esbenlash9968/videos)
+* [Even Mehl Amundsen](https://www.youtube.com/@EvenMehlAmundsen/videos)
+* [foritis wang](https://www.youtube.com/@foritiswang/videos)
+* [James Gurney](https://www.youtube.com/@JamesGurney/videos)
+* [Jordan Grimmer](https://www.youtube.com/@JordanGrimmer/videos)
+* [Kazone Art](https://www.youtube.com/@KazoneArt/videos)
+* [muraljoe](https://www.youtube.com/@muraljoe/videos)
+* [PIGEON 82](https://www.youtube.com/@666pigeon/videos)
+* [Sinix Design](https://www.youtube.com/@sinixdesign/videos)
+[Swatches](https://www.youtube.com/@Swatches/videos)
+[TFiddlerArt](https://www.youtube.com/@tfiddlerart1531/videos)
+[TamplierPainter](https://www.youtube.com/@TamplierPainter/videos)
+[Xiaofei Ye](https://www.youtube.com/@xiaofeiye1444/videos)
+[Yanjun Cheng Art](https://www.youtube.com/@YanjunChengArt/videos)
+[Yoneyama Mai](https://www.youtube.com/@yoneyamai/videos)
+[NIPS](https://www.youtube.com/@ARTBYNIPS/videos)
+[Dave Greco](https://www.youtube.com/@DaveGreco/videos)
 # 
 ### Курсы/Лекции
 # 
 * [Shaddy Safadi - Digital Painting Tutorials](https://www.youtube.com/playlist?list=PL0SSy7vUJ6ExSzVbhaliZ6S8242dJtKDm)
-
-
+* [Rinotuna's VODs](https://www.youtube.com/@JagoGambar/videos)
+[склад](https://www.youtube.com/@shiroiyuki7478/videos)
+[склад 2](https://www.youtube.com/@digitalpainting-world/videos)
 ### Рефы и прочее
 #
 > Дейли
