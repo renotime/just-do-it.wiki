@@ -1,5 +1,5 @@
 # 
-### Photoshop
+>Photoshop
 #
 * [Ctrl+Paint](https://www.youtube.com/@ctrlpainter/videos)
 * [Why Brightness Drops When You Cut Saturation? - HSB vs HSL](https://www.youtube.com/watch?v=DV9IA_dy6jU)
@@ -23,15 +23,10 @@
 * [Add Graphics to Complex Perspectives in Photoshop!](https://www.youtube.com/watch?v=Py0dlOAUfp4)
 * [How to Wrap Anything on Any Surface in Photoshop CC](https://www.youtube.com/watch?v=Xg7NvUv4o0c)
 * [5 Steps to Make a Flat Background Look Realistic! - Photoshop Tutorial](https://www.youtube.com/watch?v=nyzHq3a57zA)
+* [[ Photoshop Tutorial ] ANIME STYLE - MAKOTO SHINKAI PHOTO EFFECT](https://www.youtube.com/watch?v=8HtikLtkctY)
 >Other
 * [Blenderチュートリアル　ノーマルマップを手書きして２Dお絵描きを楽しくしよう How can I draw normal map by hand?](https://www.youtube.com/watch?v=2fPTTkAXP0s)
-
-# 
-### 3D
-#
-# 
-### 3D
-#
+* [Shoulder Girdle Paper Model](https://www.youtube.com/watch?v=eqBB2Otj4X)
 >Books
 * https://www.artiscreation.com/books.html#free
 * https://archive.org/details/folkscanomy_art?sort=-downloads
