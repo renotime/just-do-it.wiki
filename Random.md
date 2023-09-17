@@ -23,6 +23,9 @@
 * [Add Graphics to Complex Perspectives in Photoshop!](https://www.youtube.com/watch?v=Py0dlOAUfp4)
 * [How to Wrap Anything on Any Surface in Photoshop CC](https://www.youtube.com/watch?v=Xg7NvUv4o0c)
 * [5 Steps to Make a Flat Background Look Realistic! - Photoshop Tutorial](https://www.youtube.com/watch?v=nyzHq3a57zA)
+>Other
+* [Blenderチュートリアル　ノーマルマップを手書きして２Dお絵描きを楽しくしよう How can I draw normal map by hand?](https://www.youtube.com/watch?v=2fPTTkAXP0s)
+
 # 
 ### 3D
 #
