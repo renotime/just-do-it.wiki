@@ -73,8 +73,8 @@
 * [склад 2](https://www.youtube.com/@digitalpainting-world/videos)
 * [Drawing & Coloring Anime-Style Characters - Chyan](https://coloso.global/en/products/illustrator_chyan_us)
 * [Creating Complete Dynamic and Stylish Characters - Sungmoo Heo](https://coloso.global/en/products/illustrator-heosungmoo-us)
-[Express Yourself with Character Creation Ideation - Rinotuna ](https://coloso.global/en/products/illustrator-rinotuna-us)
-[Drawing & Coloring Anime-Style Characters - Chyan](https://coloso.global/en/products/illustrator_chyan_us)
+* [Express Yourself with Character Creation Ideation - Rinotuna ](https://coloso.global/en/products/illustrator-rinotuna-us)
+* [Drawing & Coloring Anime-Style Characters - Chyan](https://coloso.global/en/products/illustrator_chyan_us)
 ### Рефы и прочее
 #
 > 
