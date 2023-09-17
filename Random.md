@@ -1,6 +1,5 @@
 # 
 >Photoshop
-#
 * [Ctrl+Paint](https://www.youtube.com/@ctrlpainter/videos)
 * [Why Brightness Drops When You Cut Saturation? - HSB vs HSL](https://www.youtube.com/watch?v=DV9IA_dy6jU)
 * [The Most Realistic Way to Place Design on T-Shirt! - Photoshop Tutorial](https://www.youtube.com/watch?v=Kkg-s3gIRKQ)
@@ -26,6 +25,12 @@
 * [[ Photoshop Tutorial ] ANIME STYLE - MAKOTO SHINKAI PHOTO EFFECT](https://www.youtube.com/watch?v=8HtikLtkctY)
 >Other
 * [Blenderチュートリアル　ノーマルマップを手書きして２Dお絵描きを楽しくしよう How can I draw normal map by hand?](https://www.youtube.com/watch?v=2fPTTkAXP0s)
+* [Blender Geometry Nodes Anime Building into CSP Workflow 1/3 free](https://www.youtube.com/watch?v=3J_1L4xXKvA)
+* [Simple Blender 3D settings to render anime style interior scene background art](https://www.youtube.com/watch?v=-31HNc1zD5E)
+* [Pedestrian Overpass anime background artwork digital painting](https://www.youtube.com/watch?v=KlE3cjg4uiM)
+* [How I Make 3d Look Painted](https://www.youtube.com/watch?v=HxOD8gzxJNc)
+* [Tutorial: Using a Photo For Background Art](https://www.youtube.com/watch?v=T7HEV-nKd4E)
+* [The artist's guide to fountain pens](https://www.youtube.com/watch?v=e_pjoKf09_g)
 * [Shoulder Girdle Paper Model](https://www.youtube.com/watch?v=eqBB2Otj4X)
 >Books
 * https://www.artiscreation.com/books.html#free
