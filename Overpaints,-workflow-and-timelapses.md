@@ -65,41 +65,16 @@
 * [NIPS](https://www.youtube.com/@ARTBYNIPS/videos)
 * [Dave Greco](https://www.youtube.com/@DaveGreco/videos)
 # 
-### Курсы/Лекции
+### Курсы/Workflow
 # 
 * [Shaddy Safadi - Digital Painting Tutorials](https://www.youtube.com/playlist?list=PL0SSy7vUJ6ExSzVbhaliZ6S8242dJtKDm)
 * [Rinotuna's VODs](https://www.youtube.com/@JagoGambar/videos)
 * [склад](https://www.youtube.com/@shiroiyuki7478/videos)
 * [склад 2](https://www.youtube.com/@digitalpainting-world/videos)
+* [Drawing & Coloring Anime-Style Characters - Chyan](https://coloso.global/en/products/illustrator_chyan_us)
+* [Creating Complete Dynamic and Stylish Characters - Sungmoo Heo](https://coloso.global/en/products/illustrator-heosungmoo-us)
+[Express Yourself with Character Creation Ideation - Rinotuna ](https://coloso.global/en/products/illustrator-rinotuna-us)
+[Drawing & Coloring Anime-Style Characters - Chyan](https://coloso.global/en/products/illustrator_chyan_us)
 ### Рефы и прочее
 #
-> Дейли
-* [Line of action](https://line-of-action.com/practice-tools/figure-drawing)
-* [Quickposes](https://quickposes.com/ru/gestures/random)
-* [SketchDaily](http://reference.sketchdaily.net)
-* [Gesture Drawing](https://cubebrush.co/advanches/products/d9q6yq/gesturedrawing)
-> Фото
-* [CharacterDesign](https://www.characterdesigns.com)
-* [AdorkaStock](https://www.adorkastock.com)
-* [The Pose Archives](https://www.deviantart.com/theposearchives)
-* [Bodies in motion](https://www.bodiesinmotion.photo)
-* [кочкотян](https://www.girlswithmuscle.com)
-> 3D
-* [экорше от автора Anatomy for Sculptors](https://ecorche.anatomy4sculptors.com/figure-and-torso/muscle-man)
-* [3дшник со скетчфаба](https://sketchfab.com/rumpelshtiltshin)
-* [Обрубовка головы с двумя источниками света](https://www.artstation.com/artwork/6a0Par)
-* [Posemaniacs](https://www.posemaniacs.com)
-* [Skull sketcher 2](https://anatomy360.info/skull-sketcher-2/)
-* [Z-Anatomy](https://www.3dart.it/en/free-3d-anatomy/)
-* [Visible Body Human Anatomy Atlas for PC](https://www.visiblebody.com/anatomy-and-physiology-apps/vb-suite)
-* [Skelly](https://www.proko.com/skellyapp)
-> Еще рефы
-* [большой склад туторорефов](https://photos.google.com/share/AF1QipMbaSTp0BlK1kBCKVvfZzyDhcgCZQuaDBbp8v8Lj6hxnBaNh7YWoKwCPCYr-10--A?pli=1&key=cU5OaV9TVWhoMWlVZERnaEc2YVFKQTJHbnVDeWR3)
-* [фото Asaro head](https://www.flickr.com/photos/garyseven/sets/72157602588651653/)
-* [прически](https://www.hairfinder.com)
-* [люди картонки для 3д рендеров](https://www.vishopper.com/cut-out-people/)
-* [поиск по позе](https://x6ud.github.io/pose-search/#/)
-* [поиск по ракурсу головы](http://referenceangle.com)
-
-* [Drawing & Coloring Anime-Style Characters - Chyan](https://coloso.global/en/products/illustrator_chyan_us)
-* [Creating Complete Dynamic and Stylish Characters - Sungmoo Heo](https://coloso.global/en/products/illustrator-heosungmoo-us) 
+> 
