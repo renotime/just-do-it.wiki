@@ -30,5 +30,5 @@
 ### 3D
 #
 >Books
-https://www.artiscreation.com/books.html#free
-https://archive.org/details/folkscanomy_art?sort=-downloads
+* https://www.artiscreation.com/books.html#free
+* https://archive.org/details/folkscanomy_art?sort=-downloads
