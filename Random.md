@@ -39,3 +39,11 @@
 * The practice of oil painting and of drawing as associated with it
  by Solomon, Solomon J.
 * [THE PRACTICE & SCIENCE OF DRAWING BY HAROLD SPEED](https://www.gutenberg.org/cache/epub/14264/pg14264-images.html)
+* A primer of art
+ by John Collier
+* [The Painter in Oil A complete treatise on the principles and technique necessary to the painting of pictures in oil colors](https://www.gutenberg.org/files/30877/30877-h/30877-h.htm)
+* The art of portrait painting by Collier, John
+* [Oil painting techniques and materials](https://archive.org/details/oilpaintingtechn0000spee/mode/1up)
+* [Pictorial Composition and the Critical Judgment of Pictures](https://www.gutenberg.org/cache/epub/26638/pg26638-images.html)
+* The Classic Point Of View
+ by Kenyon Cox
