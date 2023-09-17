@@ -35,3 +35,7 @@
 >Books
 * https://www.artiscreation.com/books.html#free
 * https://archive.org/details/folkscanomy_art?sort=-downloads
+* The Training of the Memory in Art and the Education of the Artist ... Translated ... by L. D. Luard.
+* The practice of oil painting and of drawing as associated with it
+ by Solomon, Solomon J.
+* [THE PRACTICE & SCIENCE OF DRAWING BY HAROLD SPEED](https://www.gutenberg.org/cache/epub/14264/pg14264-images.html)
