@@ -75,3 +75,4 @@
 * [Drawing & Coloring Anime-Style Characters - Chyan](https://coloso.global/en/products/illustrator_chyan_us)
 * [Creating Complete Dynamic and Stylish Characters - Sungmoo Heo](https://coloso.global/en/products/illustrator-heosungmoo-us)
 * [Express Yourself with Character Creation Ideation - Rinotuna ](https://coloso.global/en/products/illustrator-rinotuna-us)
+* [How to Tell a Visual Story in Your Heart - Huahua](https://class101.net/en/products/6266c90c262f89000f7f4178?tab=pdp_recommend)
