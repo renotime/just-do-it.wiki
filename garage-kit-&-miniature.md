@@ -1,11 +1,11 @@
 # 
-### Видосы/Профили
+### Процесс/ Инструменты
 # 
-> Shading/Value
-* [Secrets of Shading- Free Preview Chapter](https://www.youtube.com/watch?v=A7vqD56pYfU)
-* [Почему цвет грязный (грязные тени)? Как избавиться от грязных цветов в рисунке?](https://www.youtube.com/watch?v=i5oEupP6UiE)
-* [Never Struggle with Lighting AGAIN! (clip from class #12)](https://www.youtube.com/watch?v=WYUtxnLZzK4)
-* [Light and Shadow - 10 Minutes To Better Painting - Episode 6](https://www.youtube.com/watch?v=xcCJ2CU-bFw)
+> Prep
+* помыть - фейри, обезжириватель, контейнер, зубная щетка
+* убрать литники, швы - модельный нож, кусачки, пилки и шкурки (400, 600, 800/ 220 - 2000)  
+* замазка, щели - шпакля (uv, нитро, полипутти, цианакрилатная, эпоксидная), лампа для UV, вазелин - ипа для очистки от вазелина 
+* установка штифтов и магнитов - латунные, алюминиевые, медные; неодимовые, кусачки для проволки, клей эпоксиный 
 * [Art Fundamentals: Shading](https://www.youtube.com/watch?v=E69Bn8rPEz0)
 * [Art Fundamentals: Values](https://www.youtube.com/watch?v=ax130yILbw0)
 * [Essential Values for Painting, Lighting and Design](https://www.youtube.com/watch?v=BTYGWfiZnMA)
@@ -33,4 +33,18 @@
 * [Art Fundamentals: Values](https://www.youtube.com/watch?v=ax130yILbw0)
 * [Essential Values for Painting, Lighting and Design](https://www.youtube.com/watch?v=BTYGWfiZnMA)
 * [Ambient Occlusion (and Ambient Light) for Painters](https://www.youtube.com/watch?v=7fLV5ezO64w)
-* [【Krenz】乾貨：練明暗交界線和抓型](https://www.youtube.com/watch?v=nxfqO-RHTjo)
+#
+### Гуиды/Техники
+#
+>гаражки
+* [гуид](https://vk.com/doc-222676138_663256782?hash=XV9JZF1eJu8wnDdSiblwdduDzpWv7eGpDDgcFrtn1w0&dl=jllNklOS8aGmZR45RyUFfB0NNu4PDn6lcDwpYL8zFp0)
+>миньки
+* [glaze drawing/blend](https://www.youtube.com/watch?v=n86RgwyMj3k&ab_channel=ZumikitoMiniatures)
+* [oils and airbrush workflow](https://www.youtube.com/watch?v=ukGDq3GEz7s&list=PLQybQSJNR3RUHePRuJqQ0JmyUdUk0e6Kc&index=21&ab_channel=MarcoFrisoniNJM)
+* [Zumikito Miniatures](https://www.youtube.com/@Zumikito/videos)
+* [Trovarion Miniatures](https://www.youtube.com/@trovarion/videos)
+* [Stahly (Tale of Painters)](https://www.youtube.com/@stahly_taleofpainters/videos)
+* [Midwinter Minis](https://www.youtube.com/@MidwinterMinis/videos)
+* [Art Fundamentals: Values](https://www.youtube.com/watch?v=ax130yILbw0)
+* [Essential Values for Painting, Lighting and Design](https://www.youtube.com/watch?v=BTYGWfiZnMA)
+* [Ambient Occlusion (and Ambient Light) for Painters](https://www.youtube.com/watch?v=7fLV5ezO64w)
