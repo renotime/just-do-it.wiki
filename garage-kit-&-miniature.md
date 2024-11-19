@@ -48,7 +48,7 @@
 * [Art Fundamentals: Values](https://www.youtube.com/watch?v=ax130yILbw0)
 * [Essential Values for Painting, Lighting and Design](https://www.youtube.com/watch?v=BTYGWfiZnMA)
 * [Ambient Occlusion (and Ambient Light) for Painters](https://www.youtube.com/watch?v=7fLV5ezO64w)
-`Японских мастеров проще всего находить в твиттере. Третий год собираю пул подписок, можете с моего аккаунта посмотреть, кого фолловить (у меня там подписка почти на всех так или иначе связанных с фигурками моделистов - скульпторы, художники) https://twitter.com/ponnie392
+```Японских мастеров проще всего находить в твиттере. Третий год собираю пул подписок, можете с моего аккаунта посмотреть, кого фолловить (у меня там подписка почти на всех так или иначе связанных с фигурками моделистов - скульпторы, художники) https://twitter.com/ponnie392
 
 Чисто моя быстрая подборка тех, кто делает очень хорошие wip'ы с разъяснениями:
 https://twitter.com/nanatenya реализм высшего уровня с ГАЙДАМИ
@@ -62,4 +62,4 @@ https://twitter.com/obZen_Djent тут много инсайда про покр
 https://twitter.com/kaoruHagii это скульптор Klondike, лепит изумительно
 https://twitter.com/shokuen скульптор Sakurako, лепит тоже божественно
 https://twitter.com/chilmirumirumi Chilmiru, мастер-скульптор
-https://twitter.com/_MIDORO_ Midoro, крутой скульптор, много wip'ов`
+https://twitter.com/_MIDORO_ Midoro, крутой скульптор, много wip'ов```
