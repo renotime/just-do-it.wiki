@@ -62,4 +62,14 @@ https://twitter.com/obZen_Djent тут много инсайда про покр
 https://twitter.com/kaoruHagii это скульптор Klondike, лепит изумительно
 https://twitter.com/shokuen скульптор Sakurako, лепит тоже божественно
 https://twitter.com/chilmirumirumi Chilmiru, мастер-скульптор
-https://twitter.com/_MIDORO_ Midoro, крутой скульптор, много wip'ов```
+https://twitter.com/_MIDORO_ Midoro, крутой скульптор, много wip'ов
+Если надо гайд для старта и не смущает английский, то почитайте блоги Muntoe на myfigurecollection
+
+https://myfigurecollection.net/blog/2360
+https://myfigurecollection.net/blog/3988
+https://myfigurecollection.net/blog/8351
+https://myfigurecollection.net/blog/9269
+https://myfigurecollection.net/blog/9272
+https://myfigurecollection.net/blog/21447
+
+У нее, пожалуй, лучший и самый систематизированный гайд для новичков из тех, что я видела. Плюс она рассказывает именно про покрас кистью - как сделать гладенько и красиво.```
