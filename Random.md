@@ -23,6 +23,7 @@
 * [How to Wrap Anything on Any Surface in Photoshop CC](https://www.youtube.com/watch?v=Xg7NvUv4o0c)
 * [5 Steps to Make a Flat Background Look Realistic! - Photoshop Tutorial](https://www.youtube.com/watch?v=nyzHq3a57zA)
 * [[ Photoshop Tutorial ] ANIME STYLE - MAKOTO SHINKAI PHOTO EFFECT](https://www.youtube.com/watch?v=8HtikLtkctY)
+* [GRADIENT MAPS for adding color?! (you'll never recover)](https://www.youtube.com/watch?v=xmYkXNkv2GE&ab_channel=PeterMohrbacher)
 >Other
 * [Blenderチュートリアル　ノーマルマップを手書きして２Dお絵描きを楽しくしよう How can I draw normal map by hand?](https://www.youtube.com/watch?v=2fPTTkAXP0s)
 * [Blender Geometry Nodes Anime Building into CSP Workflow 1/3 free](https://www.youtube.com/watch?v=3J_1L4xXKvA)
